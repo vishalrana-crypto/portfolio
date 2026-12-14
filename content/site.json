@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "title": "Dr. Vishal Sunil Rana | Associate Professor",
+    "description": "Teaching, research and publications of Dr. Vishal Sunil Rana.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#6e88dd",
+    "accent": "#4fe718",
+    "background": "light",
+    "font": "modern",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "none",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Dr. Vishal Sunil Rana",
+    "role": "Associate Professor, Department of Management",
+    "institution": "Your College Name",
+    "tagline": "I teach data structures and machine learning, and I help students turn ideas into working projects.",
+    "photo": "/profile.jpg",
+    "email": "ananya.rao@example.edu",
+    "phone": "",
+    "location": "Bengaluru, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "I have 20 years of teaching experience in undergraduate and postgraduate management. My classes focus on hands-on learning: every concept is followed by a small project.",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Machine Learning",
+        "AI in Education",
+        "Natural Language Processing",
+        "Learning Analytics",
+        "Marketing"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Associate Professor",
+          "subtitle": "G H Raisoni College of Engineering & Management, Jalgaon",
+          "period": "2023 - Present",
+          "description": "Teach Marketing, Sales and Distribution Management, Cases in Management, Digital Marketing."
+        },
+        {
+          "title": "Associate Professor",
+          "subtitle": "SSBT's College of Engineering & Management, Jalgaon",
+          "period": "2009-2023",
+          "description": "Taught organizational behavior, marketing management, cases in marketing management, principles of management, research methodology to first- and second-year students."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D. in Management Science",
+          "subtitle": "Dr.BAM University, Chh.Sambhaji Nagar (Maharashtra)",
+          "period": "2014",
+          "description": "Thesis on , \"A Study of Marketing Strategies of Automobile Industry with reference to Maruti and Hundai in Marathwada Region\""
+        },
+        {
+          "title": "MBA (Marketing)",
+          "subtitle": "KBC North Maharashtra University, Jalgaon (Maharashtra)",
+          "period": "2005",
+          "description": "MBA from School of Management Studies, KBCNMU, Jalgaon"
+        },
+        {
+          "title": "M.Com",
+          "subtitle": "Dr.BAM University, Chh.Sambhaji Nagar (Maharashtra)",
+          "period": "2006",
+          "description": "From JES College, Jalna"
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Marketing Management",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Sales and Distribution Management",
+          "description": "",
+          "link": "",
+          "tags": [
+            "MBA"
+          ]
+        },
+        {
+          "title": "Cases In Marketing Management",
+          "description": "",
+          "link": "",
+          "tags": [
+            "BBA",
+            "B.Com",
+            "MBA"
+          ]
+        },
+        {
+          "title": "",
+          "description": "Digital Marketing",
+          "link": "",
+          "tags": [
+            "MBA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "National Journals- 19, International Journals-30",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "National Conferences- 14, International Conferences-23",
+          "subtitle": "",
+          "year": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "stats",
+      "title": "Contact",
+      "visible": false,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": [
+        {
+          "value": "9423457731",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "19+",
+          "label": "Years teaching"
+        },
+        {
+          "value": "600 +",
+          "label": "Students taught"
+        },
+        {
+          "value": "49",
+          "label": "Research papers"
+        },
+        {
+          "value": "250 +",
+          "label": "Projects guided"
+        }
+      ]
+    }
+  ]
+}
