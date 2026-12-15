@@ -62,21 +62,21 @@
     {
       "id": "experience",
       "type": "timeline",
-      "title": "Experience",
+      "title": "Professional Experience",
       "visible": true,
       "body": "",
       "items": [
         {
           "title": "Associate Professor",
           "subtitle": "G H Raisoni College of Engineering & Management, Jalgaon",
-          "period": "2023 - Present",
-          "description": "Teach Marketing, Sales and Distribution Management, Cases in Management, Digital Marketing."
+          "period": "2023 – Present",
+          "description": "Teach and mentor students in Marketing, Sales and Distribution Management, Cases in Management, and Digital Marketing, emphasizing the practical application of management concepts."
         },
         {
           "title": "Associate Professor",
           "subtitle": "SSBT's College of Engineering & Management, Jalgaon",
-          "period": "2009-2023",
-          "description": "Taught organizational behavior, marketing management, cases in marketing management, principles of management, research methodology to first- and second-year students."
+          "period": "2009 – 2023",
+          "description": "Delivered undergraduate and postgraduate instruction in Organizational Behavior, Marketing Management, Cases in Marketing Management, Principles of Management, and Research Methodology."
         }
       ]
     },
