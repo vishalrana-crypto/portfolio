@@ -48,8 +48,15 @@ function initials(name) {
 }
 
 function Avatar({ p }) {
-  if (p.photo) return <img className="avatar" src={p.photo} alt={p.name || "Profile photo"} />;
-  return <div className="avatar avatar-initials" aria-hidden="true">{initials(p.name)}</div>;
+  return (
+    <div className="avatar-frame">
+      {p.photo ? (
+        <img className="avatar" src={p.photo} alt={p.name || "Profile photo"} />
+      ) : (
+        <div className="avatar avatar-initials" aria-hidden="true">{initials(p.name)}</div>
+      )}
+    </div>
+  );
 }
 
 function Hero({ p, t }) {

@@ -168,14 +168,58 @@ img {
   color: var(--text);
   background: var(--card);
 }
-.avatar {
+.avatar-frame {
+  position: relative;
   width: 220px;
   height: 220px;
+  border-radius: 50%;
+  isolation: isolate;
+  transition: transform 240ms ease;
+}
+.avatar-frame::before,
+.avatar-frame::after {
+  content: "";
+  position: absolute;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.avatar-frame::before {
+  inset: -10px;
+  z-index: -2;
+  background: conic-gradient(
+    from 0deg,
+    var(--primary),
+    var(--accent),
+    var(--primary)
+  );
+  box-shadow: 0 16px 42px color-mix(in srgb, var(--primary) 28%, transparent);
+  animation: avatar-ring 8s linear infinite;
+}
+.avatar-frame::after {
+  inset: -18px;
+  z-index: -3;
+  border: 1px solid color-mix(in srgb, var(--primary) 32%, transparent);
+  opacity: 0.7;
+}
+.avatar-frame:hover {
+  transform: translateY(-6px);
+}
+.avatar {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
   border-radius: 50%;
   object-fit: cover;
   border: 6px solid var(--card);
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  transition: filter 240ms ease, transform 240ms ease;
 }
+.avatar-frame:hover .avatar {
+  filter: saturate(1.08) contrast(1.03);
+  transform: scale(1.025);
+}
+.square .avatar-frame,
 .square .avatar {
   border-radius: 0;
 }
@@ -186,6 +230,11 @@ img {
   font-weight: 700;
   color: #fff;
   background: linear-gradient(135deg, var(--primary), var(--accent));
+}
+@keyframes avatar-ring {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 /* Sections */
@@ -413,7 +462,7 @@ img {
   .layout-split .hero-media {
     order: -1;
   }
-  .layout-split .avatar {
+  .layout-split .avatar-frame {
     width: 150px;
     height: 150px;
   }
@@ -443,7 +492,7 @@ img {
   .hero-media {
     order: -1;
   }
-  .avatar {
+  .avatar-frame {
     width: 140px;
     height: 140px;
   }
@@ -463,6 +512,16 @@ img {
   .contact-list li {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avatar-frame,
+  .avatar {
+    transition: none;
+  }
+  .avatar-frame::before {
+    animation: none;
   }
 }
 
